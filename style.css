@@ -1,0 +1,687 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #fafcf2);
+}
+
+/* HEADER */
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 75px;
+    padding: 0 40px;
+    background: #dde2e6;
+    border-bottom: 10px solid #babbbc;
+}
+
+/* LOGO */
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo img{
+    width: 180px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* MENU */
+.menu{
+    display: flex;
+    gap: 50px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+    padding: 8px 14px;
+    border-radius: 8px;
+}
+
+.menu a:hover{
+    background: #f5a700;
+    color: white;
+}
+
+/* LADO DIREITO */
+.lado-direito{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.numero_emergencia{
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+    border-radius: 8px;
+}
+.numero_emergencia:hover{
+    background: #f5a700;
+    color: white;
+}
+.btn-cliente{
+    background: #f5a700;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 40px 60px;
+    
+}
+
+/* TEXTO */
+.text {
+    max-width: 740px;
+}
+
+.tag {
+    background: #ffe6b3;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    display: inline-block;
+    margin-bottom: 20px;
+    margin-left: 10%;
+}
+
+.text h1 {
+    font-size: 50px;
+    margin-bottom: 25px;
+    margin-left: 10%;
+}
+
+.text p {
+    color: #555;
+    margin-bottom: 20px;
+    margin-left: 10%;
+}
+
+/* BOTÕES */
+.buttons button {
+    padding: 12px 18px;
+    margin-right: -10%;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 10%;
+}
+
+.btn-primary {
+    background: #f5a700;
+    border: none;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 2px solid #f5a700;
+}
+
+/* CARD */
+.card {
+    position: relative;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 500px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* IMAGEM DO ÔNIBUS */
+.img-onibus{
+    width: 100%;
+    Height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* PNG DOS SÍMBOLOS SOBRE AS CAIXAS */
+.Icones{
+    position: absolute;
+    width: 350px; /* tamanho da imagem */
+    bottom: -24px; /* sobe ou desce */
+    left: 35%;
+    transform: translateX(-50%);
+    z-index: 999;
+}
+
+/* GRID DAS CAIXAS */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.box {
+    padding: 15px;
+    width: 225px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.blue   {background: #dbeafe;}
+.green  {background: #d1fae5;}
+.yellow {background: #fef3c7;}
+.purple {background: #ede9fe;}
+
+.box strong {
+    display: block;
+    font-size: 15px;
+}
+
+#rotas{
+    background: linear-gradient(to bottom,
+    #f7f7f7,
+    #f4f0e3);
+    padding: 60px;
+}
+
+#cadastro{
+    background: linear-gradient(to bottom,
+    #f4f0e3,
+    #f4e4b8);
+    padding: 60px;
+}
+
+#rastreamento{
+    background: linear-gradient(to bottom,
+    #f4e4b8,
+    #dde8f5);
+    padding: 60px;
+}
+
+#motorista{
+    background: linear-gradient(to bottom,
+    #dde8f5,
+    #ffffff);
+    padding: 60px;
+}
+
+.rotas{
+    padding: 80px 60px 150px;
+    text-align: center;
+    background: #f8f8f8;
+    padding: 60px;
+}
+
+.rotas h2{
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.subtitulo{
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.alunos-box{
+    background: #d7f5df;
+    width: fit-content;
+    margin: 0 auto 50px;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-weight: bold;
+    color: #1c6b38;
+}
+
+.cards-rotas{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card-rota{
+    background: white;
+    width: 350px;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.topo-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.vagas{
+    background: #d9f7df;
+    color: green;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.amarelo{
+    background: #fff2c7;
+    color: #c58a00;
+}
+
+.card-rota p{
+    margin-bottom: 18px;
+    color: #444;
+}
+
+.horarios{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.card-rota button{
+    width: 100%;
+    background: #f5b400;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.card-rota button:hover{
+    background: #e5a600;
+}
+
+#cadastro{
+    padding: 80px 60px;
+    background: linear-gradient(to bottom,
+    #f4f0e3,
+    #dde8f5);
+}
+
+.titulo-cadastro{
+    text-align: center;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.subtitulo-cadastro{
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+}
+
+.form-container{
+    display: flex;
+    justify-content: center;
+}
+
+.form-cadastro{
+    background: white;
+    width: 100%;
+    max-width: 900px;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.grupo{
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo label{
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.grupo input,
+.grupo select{
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.endereco{
+    grid-column: span 2;
+}
+
+.btn-enviar{
+    grid-column: span 2;
+    background: #f5b400;
+    border: none;
+    padding: 18px;
+    border-radius: 14px;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-enviar:hover{
+    background: #e0a500;
+}
+
+#rastreamento{
+    padding: 80px 60px;
+    background: linear-gradient(to bottom,
+    #dde8f5,
+    #ffffff);
+}
+
+.titulo-rastreamento{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.subtitulo-rastreamento{
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+}
+
+.rastreamento-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* MAPA */
+.mapa-box{
+    background: #dce9fa;
+    width: 800px;
+    height: 420px;
+    border-radius: 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.icone-mapa{
+    width: 80px;
+    height: 80px;
+    background: #f5b400;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.texto-mapa{
+    color: #666;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+.info-rota{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 320px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+/* PAINEL DAS ROTAS */
+.rotas-box{
+    background: white;
+    width: 350px;
+    border-radius: 25px;
+    padding: 30px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.rotas-box h3{
+    margin-bottom: 25px;
+}
+
+.rota{
+    width: 100%;
+    border: none;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 18px;
+    text-align: left;
+    background: #ececec;
+    transition: 0.3s;
+}
+
+/* QUANDO PASSAR O MOUSE */
+.rota:hover{
+    background: #f5b400;
+}
+
+/* QUANDO ESTIVER SELECIONADA */
+.rota.ativa{
+    background: #f5b400;
+}
+
+/* MOTORISTAS */
+
+.motorista{
+    padding: 80px 60px;
+    background: #f5f5f5;
+    text-align: center;
+}
+
+.motorista h2{
+    font-size: 46px;
+    margin-bottom: 15px;
+}
+
+.subtitulo-motorista{
+    color: #666;
+    margin-bottom: 50px;
+}
+
+.motorista-grid{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.motorista-card{
+    width: 300px;
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.motorista-card:hover{
+    transform: translateY(-5px);
+}
+
+.avatar{
+    width: 90px;
+    height: 90px;
+    background: linear-gradient(135deg,#3b82f6,#1d4ed8);
+    color: white;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 34px;
+    font-weight: bold;
+
+    margin: 0 auto 20px;
+}
+
+.motorista-card h3{
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.info{
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.info small{
+    display: block;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.info p{
+    font-weight: bold;
+}
+
+.telefone{
+    background: #eafff1;
+    border: 1px solid #a7efc0;
+}
+
+.veiculo{
+    background: #eef4ff;
+    border: 1px solid #bdd0ff;
+}
+
+.rotas-info{
+    background: #fff8e4;
+    border: 1px solid #f3d36c;
+}
+
+.tags{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.tags span{
+    background: #f5d76e;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.btn-whatsapp{
+    display: block;
+    background: #22c55e;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover{
+    background: #16a34a;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
